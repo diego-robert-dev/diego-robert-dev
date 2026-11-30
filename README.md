@@ -8,7 +8,7 @@ Durante mi práctica profesional en Hazloagil trabajé en desarrollo y mantenimi
 
 | Proyecto | Qué hice |
 | --- | --- |
-| **Essencial Estética** · [Sitio](https://essencialestetica.cl/) · | Desarrollé una plataforma para consultar tratamientos y productos, solicitar citas y gestionar la atención desde un panel de administración. |
+| **Essencial Estética** · [Sitio](https://essencialestetica.cl/) | Desarrollé una plataforma para consultar tratamientos y productos, solicitar citas y gestionar la atención desde un panel de administración. |
 | **Repuestos Ferrari** · [Sitio](https://repuestosferrari.netlify.app/) | Desarrollé una aplicación para gestionar clientes, camiones, facturas e inventario de un negocio de ferretería y repuestos, desde la interfaz hasta la integración con Supabase. |
 | **SeñaText** · [Demo](https://senatext.netlify.app/) | Desarrollé el frontend en equipo para un prototipo académico que explora el uso de la lengua de señas chilena y el texto en la atención primaria. |
 
