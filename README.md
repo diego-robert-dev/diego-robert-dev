@@ -44,7 +44,11 @@ Durante mi práctica profesional en Hazloagil trabajé en desarrollo y mantenimi
 
 ## Contacto
 
-<a href="https://www.linkedin.com/in/diego-robert-2581a0359/">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="24" height="24">
-  Diego Robert en LinkedIn
-</a>
+<h2>Contacto</h2>
+
+<p>
+  <a href="https://www.linkedin.com/in/diego-robert-2581a0359/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="" width="24" height="24" align="middle">
+    Diego Robert en LinkedIn
+  </a>
+</p>
