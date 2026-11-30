@@ -46,11 +46,19 @@ Durante mi práctica profesional en Hazloagil trabajé en desarrollo y mantenimi
 
 <table>
   <tr>
-    <td valign="middle">
+    <td align="center" valign="middle">
       <a href="https://www.linkedin.com/in/diego-robert-2581a0359/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="24" height="24"></a>
     </td>
-    <td valign="middle">
+    <td align="center" valign="middle">
       <a href="https://www.linkedin.com/in/diego-robert-2581a0359/">Diego Robert en LinkedIn</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="mailto:diego.robert456r@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" width="24" height="24"></a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="mailto:diego.robert456r@gmail.com">diego.robert456r@gmail.com</a>
     </td>
   </tr>
 </table>
